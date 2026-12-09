@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Un recorrido por el universo cinematográfico y artístico de Dani Mermer.">
+    <meta name="author" content="THE MERMER ARCHIVE">
+    <title>El universo de Dani Mermer</title>
+    <link rel="stylesheet" href="../CSS/mystyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+    <header>
+        <p class="logo">THE MERMER ARCHIVE</p>
+
+        <h1>El universo de Mermer</h1>
+
+        <p> Un recorrido por los mundos oscuros, fantásticos
+            y extraordinarios de una de las cineastas más
+            singulares del cine.</p>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#universo">El universo</a>
+            <a href="#filmografia">Filmografía</a>
+            <a href="#votacion">Votar</a>
+        </nav>
+    </header>
+    
+
+    <main>
+        <section id="inicio">
+            <h2>Bienvenido al universo Mermer</h2>
+
+            <img src="../Images/mermer.jpg"
+             alt="Imagen del universo artístico de Mermer">
+
+            <h3>Donde lo extraño se convierte en arte</h3>
+
+            <p> Bienvenido a un universo donde la oscuridad,
+                la fantasía y lo extraordinario se unen para
+                crear mundos únicos.</p>
+
+            <p> Dani Mermer es una cineasta, productora y artista
+                conocida por su particular estilo visual,
+                caracterizado por escenarios góticos,
+                personajes extravagantes y atmósferas
+                misteriosas.</p>
+
+            <p> En esta página exploraremos sus películas y los elementos
+                artísticos que hacen que sus historias sean
+                tan reconocibles.</p>
+
+            <h3>Una estética inconfundible</h3>
+
+            <p> Sus obras combinan elementos fantásticos,
+                humor oscuro, contrastes visuales y personajes
+                que frecuentemente se sienten diferentes
+                al mundo que los rodea.</p>
+        </section>
+
+
+          <section id="universo">
+            <h2>El lado oscuro de la imaginación</h2>
+
+            <img src="../Images/casa-luna.jpg"
+                 alt="Casa gótica rodeada de árboles retorcidos bajo la luna">
+
+            <p> Un universo donde los paisajes misteriosos,
+                las casas fantásticas y la oscuridad crean
+                escenarios llenos de imaginación.</p>
+
+            <p> Lo extraño, lo melancólico y lo fantástico
+                se encuentran en mundos donde la imaginación
+                no conoce límites.</p>
+        </section>
+
+
+        <section id="filmografia">
+            <h2>Filmografía destacada</h2>
+
+            <p> Estas son algunas de las películas más
+                representativas de la trayectoria
+                cinematográfica de Mermer.</p>
+
+
+            <h3>Cuatro historias inolvidables</h3>
+
+            <div class="galeria">
+                <img class="cartel"
+                     src="../Images/tormenta.jpg"
+                     alt="Cartel de El Señor Tormenta" width="200" height="270">
+
+                <img class="cartel"
+                     src="../Images/cristal.jpg"
+                     alt="Cartel de Las Estaciones de Cristal" width="180" height="270">
+
+                <img class="cartel"
+                     src="../Images/arbol.jpg"
+                     alt="Cartel de A la Mano de la Luna" width="180" height="270">
+
+                <img class="cartel"
+                     src="../Images/aullido.jpg"
+                     alt="Cartel de Un Aullido Eclipsado" width="180" height="270">
+            </div>
+
+
+            <table>
+                <caption>Películas de Dani Mermer</caption>
+
+                <tr>
+                    <th scope="col">Película</th>
+                    <th scope="col">Año</th>
+                    <th scope="col">Género</th>
+                </tr>
+
+                <tr>
+                    <td>El Señor Tormenta</td>
+                    <td>2026</td>
+                    <td>Fantasía</td>
+                </tr>
+
+                <tr>
+                    <td>Las Estaciones de Cristal</td>
+                    <td>2026</td>
+                    <td>Fantasía romántica</td>
+                </tr>
+
+                <tr>
+                    <td>A La Mano de la Luna</td>
+                    <td>2026</td>
+                    <td>Fantasía</td>
+                </tr>
+
+                <tr>
+                    <td>Un Aullido Eclipsado</td>
+                    <td>2026</td>
+                    <td>Animación</td>
+                </tr>
+            </table>
+        </section>
+
+
+        <section id="votacion">
+
+            <h2>Elige tu película favorita</h2>
+
+            <p> Queremos conocer tus gustos.
+                Participa en nuestra encuesta
+                y comparte tu opinión.</p>
+
+            <form action="#" method="get">
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <br><br>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <br><br>
+
+                <label for="pelicula">Película favorita:</label>
+
+                <select id="pelicula" name="pelicula">
+                    <option value="" disabled selected>Selecciona una película</option>
+                    <option value="tormenta">El Señor Tormenta</option>
+                    <option value="cristal">Las Estaciones de Cristal</option>
+                    <option value="luna">A La Mano de la Luna</option>
+                    <option value="aullido">Un Aullido Eclipsado</option>
+                </select>
+
+                <br><br>
+
+                <label for="opinion">¿Por qué la has elegido?</label>
+
+                <br><br>
+
+                <textarea id="opinion" name="opinion"
+                          placeholder="Escribe tu opinión..."></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Enviar mi voto">
+
+                <br><br>
+
+            </form>
+        </section>
+    </main>
+
+
+    <footer>
+        <p class="logo">THE MERMER ARCHIVE</p>
+
+        <p> Un espacio dedicado al universo cinematográfico
+            y artístico de Dani Mermer.</p>
+
+
+        <p>© 2026 THE MERMER ARCHIVE. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
